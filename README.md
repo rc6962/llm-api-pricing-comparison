@@ -36,3 +36,8 @@ Most APIs price per **1M tokens** separately for:
 - how you pay (crypto, card) and whether KYC is required
 
 Live pricing: https://littleusedbox.com/pricing
+
+
+---
+
+*Last reviewed: 2026 — see [littleusedbox.com](https://littleusedbox.com) for live pricing.*
